@@ -1,0 +1,125 @@
+════════════════════════════════════════════════════════════════
+  SAP MODULE FINDER – Guide d'installation et d'utilisation
+  🇫🇷 FRANÇAIS
+════════════════════════════════════════════════════════════════
+
+Ce site fonctionne entièrement en local, sans connexion internet
+ni serveur. Il suffit de télécharger le dossier et d'ouvrir un
+fichier dans votre navigateur.
+
+
+────────────────────────────────────────────
+  ÉTAPE 1 — Télécharger le dossier depuis Google Drive
+────────────────────────────────────────────
+
+1. Ouvrez le lien Google Drive qui vous a été communiqué.
+
+2. Une fois dans le dossier partagé, cliquez sur le nom du
+   dossier dans la barre de navigation en haut à gauche pour
+   le sélectionner entièrement.
+
+3. Cliquez sur le bouton "⋮" (trois points) ou faites un
+   clic droit sur le dossier, puis choisissez :
+       → "Télécharger"
+
+4. Google Drive va créer un fichier ZIP et le téléchargement
+   démarrera automatiquement (fichier nommé par exemple
+   "Outils choix spé.zip").
+
+   ⚠ Si le dossier est volumineux, la préparation du ZIP
+     peut prendre quelques secondes.
+
+
+────────────────────────────────────────────
+  ÉTAPE 2 — Extraire le fichier ZIP
+────────────────────────────────────────────
+
+  Sur Windows :
+  ─────────────
+  1. Localisez le fichier ZIP téléchargé (généralement dans
+     le dossier "Téléchargements").
+  2. Faites un clic droit dessus.
+  3. Choisissez "Extraire tout…" puis cliquez sur "Extraire".
+  4. Un dossier du même nom apparaît à côté du ZIP.
+
+  Sur Mac :
+  ─────────
+  1. Double-cliquez simplement sur le fichier ZIP.
+  2. Le dossier extrait apparaît au même emplacement.
+
+  ✔ Vous pouvez placer le dossier extrait où vous le souhaitez
+    sur votre ordinateur (Bureau, Documents, etc.).
+
+
+────────────────────────────────────────────
+  ÉTAPE 3 — Lancer le site
+────────────────────────────────────────────
+
+1. Ouvrez le dossier extrait.
+
+2. Double-cliquez sur le fichier :
+       index.html
+
+3. Le site s'ouvre dans votre navigateur par défaut.
+
+   ✔ Aucune installation supplémentaire n'est nécessaire.
+   ✔ Aucune connexion internet n'est requise.
+   ✔ Tous les navigateurs modernes sont compatibles :
+       - Google Chrome  (recommandé)
+       - Mozilla Firefox
+       - Microsoft Edge
+       - Safari (Mac)
+
+
+────────────────────────────────────────────
+  UTILISATION
+────────────────────────────────────────────
+
+1. Sur l'écran d'accueil, sélectionnez la langue souhaitée
+   (FR / EN / ES) et le thème (clair 🌙 / sombre ☀️) via
+   la barre en haut à droite.
+
+2. Cliquez sur "Commencer le test".
+
+3. Répondez aux 4 questions de contexte (domaine, expérience
+   SAP, préférences de tâches, environnement de travail),
+   puis cliquez sur "Démarrer les tests →".
+
+4. Passez les 5 tests dans l'ordre :
+       • RIASEC        – Intérêts professionnels  (48 questions)
+       • Cognitif      – Préférences cognitives   (28 questions)
+       • Logique       – Raisonnement logique     (15 questions)
+       • DISC          – Profil de personnalité   (28 questions)
+       • Affinités SAP – Appétences métiers       (29 questions)
+
+5. Vos résultats s'affichent avec :
+       - Les 3 modules SAP les plus adaptés à votre profil
+       - Un indice de fiabilité de l'analyse
+       - Des graphiques détaillés par dimension
+       - Une interprétation personnalisée
+
+6. Cliquez sur "📄 Exporter PDF" pour sauvegarder ou imprimer
+   vos résultats.
+
+7. Cliquez sur "🔄 Recommencer" pour refaire les tests.
+
+
+────────────────────────────────────────────
+  RÉSOLUTION DE PROBLÈMES
+────────────────────────────────────────────
+
+❌ La page s'affiche vide ou avec des erreurs :
+   → Assurez-vous d'avoir extrait le ZIP avant d'ouvrir le
+     fichier. Ouvrir index.html directement depuis le ZIP
+     ne fonctionne pas.
+
+❌ Les graphiques ne s'affichent pas :
+   → Une connexion internet est nécessaire uniquement pour
+     charger la bibliothèque de graphiques (Chart.js).
+     Connectez-vous puis rechargez la page (F5).
+
+❌ Le fichier ne s'ouvre pas en double-cliquant :
+   → Faites un clic droit sur index.html
+     → "Ouvrir avec" → choisissez votre navigateur.
+
+════════════════════════════════════════════════════════════════

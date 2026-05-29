@@ -1,0 +1,123 @@
+════════════════════════════════════════════════════════════════
+  SAP MODULE FINDER – Installation and User Guide
+  🇬🇧 ENGLISH
+════════════════════════════════════════════════════════════════
+
+This website runs entirely offline — no internet connection or
+server is required. Simply download the folder and open one
+file in your browser.
+
+
+────────────────────────────────────────────
+  STEP 1 — Download the folder from Google Drive
+────────────────────────────────────────────
+
+1. Open the Google Drive link that was shared with you.
+
+2. Once inside the shared folder, click on the folder name
+   in the navigation bar at the top left to select it.
+
+3. Click the "⋮" button (three dots) or right-click the
+   folder, then choose:
+       → "Download"
+
+4. Google Drive will create a ZIP file and the download will
+   start automatically (the file will be named something like
+   "Outils choix spé.zip").
+
+   ⚠ If the folder is large, it may take a few seconds to
+     prepare the ZIP file.
+
+
+────────────────────────────────────────────
+  STEP 2 — Extract the ZIP file
+────────────────────────────────────────────
+
+  On Windows:
+  ───────────
+  1. Locate the downloaded ZIP file (usually in your
+     "Downloads" folder).
+  2. Right-click on it.
+  3. Choose "Extract All…" then click "Extract".
+  4. A folder with the same name will appear next to the ZIP.
+
+  On Mac:
+  ───────
+  1. Simply double-click the ZIP file.
+  2. The extracted folder appears in the same location.
+
+  ✔ You can place the extracted folder anywhere on your
+    computer (Desktop, Documents, etc.).
+
+
+────────────────────────────────────────────
+  STEP 3 — Open the website
+────────────────────────────────────────────
+
+1. Open the extracted folder.
+
+2. Double-click on the file:
+       index.html
+
+3. The website will open in your default browser.
+
+   ✔ No additional installation is required.
+   ✔ No internet connection is needed.
+   ✔ All modern browsers are supported:
+       - Google Chrome  (recommended)
+       - Mozilla Firefox
+       - Microsoft Edge
+       - Safari (Mac)
+
+
+────────────────────────────────────────────
+  HOW TO USE
+────────────────────────────────────────────
+
+1. On the home screen, select your preferred language
+   (FR / EN / ES) and theme (light 🌙 / dark ☀️) using
+   the bar in the top right corner.
+
+2. Click "Start the test".
+
+3. Answer the 4 context questions (field, SAP experience,
+   task preferences, work environment), then click
+   "Start the tests →".
+
+4. Complete the 5 tests in order:
+       • RIASEC       – Professional interests   (48 questions)
+       • Cognitive    – Cognitive preferences    (28 questions)
+       • Logic        – Logical reasoning        (15 questions)
+       • DISC         – Personality profile      (28 questions)
+       • SAP Affinities – Business preferences   (29 questions)
+
+5. Your results will display:
+       - The 3 SAP modules best suited to your profile
+       - A reliability score for the analysis
+       - Detailed charts for each dimension
+       - A personalised interpretation
+
+6. Click "📄 Export PDF" to save or print your results.
+
+7. Click "🔄 Restart" to take the tests again.
+
+
+────────────────────────────────────────────
+  TROUBLESHOOTING
+────────────────────────────────────────────
+
+❌ The page appears blank or shows errors:
+   → Make sure you have extracted the ZIP before opening
+     the file. Opening index.html directly from inside
+     the ZIP will not work.
+
+❌ Charts are not displaying:
+   → An internet connection is only needed to load the
+     charting library (Chart.js).
+     Connect to the internet and reload the page (F5).
+
+❌ The file does not open when double-clicked:
+   → Right-click on index.html
+     → "Open with" → choose your browser.
+
+════════════════════════════════════════════════════════════════

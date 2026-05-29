@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAP Module Finder – Quel module SAP pour vous ?</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <!-- ── Barre langue & thème (fixe) ─────────────────────── -->
+  <div class="controls-bar" id="controls-bar">
+    <div class="lang-selector">
+      <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
+      <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+      <button class="lang-btn" data-lang="es">🇪🇸 ES</button>
+    </div>
+    <span class="controls-sep"></span>
+    <button class="theme-toggle" id="btn-theme" title="Thème">🌙</button>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN D'ACCUEIL
+  ════════════════════════════════════════════ -->
+  <div id="screen-home" class="screen active">
+    <div class="hero">
+      <div class="hero__logo">
+        <img src="assets/icons/sap-logo.svg" alt="SAP" class="hero__sap-icon" />
+      </div>
+      <h1 class="hero__title" data-i18n="heroTitle">Quel module SAP<br/>est fait pour vous&nbsp;?</h1>
+      <p class="hero__subtitle" data-i18n="heroSubtitle">
+        Passez 5 tests rapides (≈&nbsp;20&nbsp;min) et découvrez les modules SAP
+        qui correspondent à votre profil, vos aptitudes et vos affinités métiers.
+      </p>
+      <div class="hero__tests-preview">
+        <div class="test-badge">🧭 RIASEC</div>
+        <div class="test-badge">🧠 Cognitif</div>
+        <div class="test-badge">🔢 Logique</div>
+        <div class="test-badge">🎭 DISC</div>
+        <div class="test-badge">⚙️ Affinité SAP</div>
+      </div>
+      <button class="btn btn--primary btn--large" id="btn-start" data-i18n="btnStart">Commencer le test</button>
+      <p class="hero__legal"><button class="btn-link" id="btn-legal" data-i18n="legalLink">Mentions légales &amp; Disclaimer</button></p>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN CONTEXTE (avant les tests)
+  ════════════════════════════════════════════ -->
+  <div id="screen-context" class="screen">
+    <div class="context-container">
+      <div class="context-header">
+        <div class="context-header__icon">👤</div>
+        <h2 data-i18n="contextTitle">Votre profil de départ</h2>
+        <p data-i18n="contextSubtitle">3 questions rapides pour personnaliser vos résultats</p>
+      </div>
+
+      <div class="context-form">
+        <!-- Identité de l'utilisateur -->
+        <div class="context-question">
+          <p class="context-question__label" data-i18n="contextIdentity">Vos informations</p>
+          <div class="identity-inputs">
+            <div class="identity-input-group">
+              <label class="identity-label" for="input-prenom" data-i18n="contextPrenom">Prénom</label>
+              <input type="text" id="input-prenom" class="identity-input" data-i18n-placeholder="contextPrenomPlaceholder" placeholder="Votre prénom" autocomplete="given-name" maxlength="50" />
+            </div>
+            <div class="identity-input-group">
+              <label class="identity-label" for="input-nom" data-i18n="contextNom">Nom</label>
+              <input type="text" id="input-nom" class="identity-input" data-i18n-placeholder="contextNomPlaceholder" placeholder="Votre nom de famille" autocomplete="family-name" maxlength="50" />
+            </div>
+          </div>
+        </div>
+
+        <div class="context-question">
+          <p class="context-question__label" data-i18n="contextQ1">Votre domaine actuel ou votre formation</p>
+          <div class="context-chips" data-group="domain">
+            <button class="chip" data-value="finance">💰 Finance / Comptabilité</button>
+            <button class="chip" data-value="supply">📦 Supply Chain / Logistique</button>
+            <button class="chip" data-value="rh">👥 Ressources Humaines</button>
+            <button class="chip" data-value="it">💻 Informatique / IT</button>
+            <button class="chip" data-value="commercial">🛒 Commercial / Ventes</button>
+            <button class="chip" data-value="production">🏭 Production / Industrie</button>
+            <button class="chip" data-value="autre">🎓 Autre / En formation</button>
+          </div>
+        </div>
+
+        <div class="context-question">
+          <p class="context-question__label" data-i18n="contextQ2">Votre expérience avec SAP</p>
+          <div class="context-chips" data-group="sapExp">
+            <button class="chip" data-value="none">Aucune</button>
+            <button class="chip" data-value="basic">Notions de base</button>
+            <button class="chip" data-value="user">Utilisateur régulier</button>
+            <button class="chip" data-value="consultant">Consultant / Expert</button>
+          </div>
+        </div>
+
+        <div class="context-question">
+          <p class="context-question__label" data-i18n="contextQ3">Les tâches qui vous attirent le plus</p>
+          <div class="context-chips" data-group="taskPref">
+            <button class="chip" data-value="data">📊 Analyser des données</button>
+            <button class="chip" data-value="people">🤝 Travailler avec les gens</button>
+            <button class="chip" data-value="tech">⚙️ Résoudre des problèmes techniques</button>
+            <button class="chip" data-value="process">📋 Optimiser des processus</button>
+          </div>
+        </div>
+
+        <div class="context-question">
+          <p class="context-question__label" data-i18n="contextQ4">L'environnement de travail qui vous correspond</p>
+          <div class="context-chips" data-group="environment">
+            <button class="chip" data-value="bigcorp">🏢 Grande entreprise industrielle</button>
+            <button class="chip" data-value="esn">💼 ESN / Cabinet de conseil</button>
+            <button class="chip" data-value="pme">🏪 PME / Start-up</button>
+            <button class="chip" data-value="public">🏗️ Secteur public / Administration</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn--primary btn--large" id="btn-context-next" data-i18n="btnContextNext" disabled>Démarrer les tests →</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       BARRE DE PROGRESSION GLOBALE
+  ════════════════════════════════════════════ -->
+  <div id="global-progress" class="global-progress hidden">
+    <div class="global-progress__steps">
+
+      <div class="step-item" data-step="0">
+        <div class="step-item__bubble"><span class="step-item__num">1</span></div>
+        <div class="step-item__meta">
+          <span class="step-item__label" data-i18n="step1">RIASEC</span>
+          <span class="step-item__pct" id="step-pct-0"></span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+
+      <div class="step-item" data-step="1">
+        <div class="step-item__bubble"><span class="step-item__num">2</span></div>
+        <div class="step-item__meta">
+          <span class="step-item__label" data-i18n="step2">Cognitif</span>
+          <span class="step-item__pct" id="step-pct-1"></span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+
+      <div class="step-item" data-step="2">
+        <div class="step-item__bubble"><span class="step-item__num">3</span></div>
+        <div class="step-item__meta">
+          <span class="step-item__label" data-i18n="step3">Logique</span>
+          <span class="step-item__pct" id="step-pct-2"></span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+
+      <div class="step-item" data-step="3">
+        <div class="step-item__bubble"><span class="step-item__num">4</span></div>
+        <div class="step-item__meta">
+          <span class="step-item__label" data-i18n="step4">DISC</span>
+          <span class="step-item__pct" id="step-pct-3"></span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+
+      <div class="step-item" data-step="4">
+        <div class="step-item__bubble"><span class="step-item__num">5</span></div>
+        <div class="step-item__meta">
+          <span class="step-item__label" data-i18n="step5">SAP</span>
+          <span class="step-item__pct" id="step-pct-4"></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN DE TEST (Likert / QCM)
+  ════════════════════════════════════════════ -->
+  <div id="screen-test" class="screen">
+    <div class="test-container">
+
+      <!-- En-tête du test -->
+      <div class="test-header">
+        <div class="test-header__icon" id="test-icon"></div>
+        <div class="test-header__info">
+          <h2 id="test-title">Test RIASEC</h2>
+          <p id="test-description">Évaluez votre accord avec chaque affirmation.</p>
+        </div>
+      </div>
+
+      <!-- Indicateur de progression locale -->
+      <div class="progress-local">
+        <div class="progress-local__bar">
+          <div class="progress-local__fill" id="local-fill"></div>
+        </div>
+        <span id="progress-text">1 / 36</span>
+      </div>
+
+      <!-- Corps de la question -->
+      <div class="question-card" id="question-card">
+        <p class="question-card__text" id="question-text">Loading…</p>
+
+        <!-- Réponse Likert (RIASEC / Cognitif) -->
+        <div class="likert-scale" id="likert-scale">
+          <label class="likert-option" data-value="1">
+            <input type="radio" name="answer" value="1" />
+            <span class="likert-option__label" data-i18n="likert1">Pas du tout</span>
+          </label>
+          <label class="likert-option" data-value="2">
+            <input type="radio" name="answer" value="2" />
+            <span class="likert-option__label" data-i18n="likert2">Peu</span>
+          </label>
+          <label class="likert-option" data-value="3">
+            <input type="radio" name="answer" value="3" />
+            <span class="likert-option__label" data-i18n="likert3">Moyennement</span>
+          </label>
+          <label class="likert-option" data-value="4">
+            <input type="radio" name="answer" value="4" />
+            <span class="likert-option__label" data-i18n="likert4">Assez</span>
+          </label>
+          <label class="likert-option" data-value="5">
+            <input type="radio" name="answer" value="5" />
+            <span class="likert-option__label" data-i18n="likert5">Tout à fait</span>
+          </label>
+        </div>
+
+        <!-- Réponse QCM (Logique) -->
+        <div class="qcm-options" id="qcm-options" style="display:none;">
+          <!-- Généré dynamiquement -->
+        </div>
+      </div>
+
+      <!-- Bouton suivant -->
+      <div class="test-footer">
+        <button class="btn btn--primary" id="btn-next" data-i18n="btnNext" disabled>Suivant →</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN DE TRANSITION (entre les tests)
+  ════════════════════════════════════════════ -->
+  <div id="screen-transition" class="screen">
+    <div class="transition-card">
+      <div class="transition-card__icon" id="transition-icon">✅</div>
+      <h2 id="transition-title">Test terminé !</h2>
+      <p id="transition-message">Vous avez complété le test RIASEC.</p>
+      <button class="btn btn--primary btn--large" id="btn-continue" data-i18n="btnContinue">Continuer →</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN DE CHARGEMENT / CALCUL
+  ════════════════════════════════════════════ -->
+  <div id="screen-loading" class="screen">
+    <div class="loading-container">
+      <div class="spinner"></div>
+      <p class="loading-text" data-i18n="loadingText">Analyse de votre profil en cours…</p>
+      <p class="loading-subtext" data-i18n="loadingSubtext">Calcul des scores et génération des recommandations SAP</p>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN DE RÉSULTATS
+  ════════════════════════════════════════════ -->
+  <div id="screen-results" class="screen">
+    <div class="results-container">
+
+      <!-- En-tête PDF (visible uniquement à l'impression) -->
+      <div id="pdf-identity" class="pdf-identity">
+        <div class="pdf-identity__info">
+          <span class="pdf-identity__name" id="pdf-identity__name"></span>
+          <span class="pdf-identity__sep">·</span>
+          <span class="pdf-identity__date" id="pdf-identity__date"></span>
+        </div>
+        <div class="pdf-identity__app">SAP Module Finder</div>
+      </div>
+
+      <!-- Titre -->
+      <div class="results-header">
+        <h1 data-i18n="resultsTitle">Vos résultats</h1>
+        <p class="results-header__subtitle" data-i18n="resultsSubtitle">Votre profil SAP personnalisé</p>
+      </div>
+
+      <!-- Fiabilité de l'analyse -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionReliability">🔒 Fiabilité de l'analyse</h2>
+        <div id="reliability-container">
+          <!-- Généré dynamiquement -->
+        </div>
+      </section>
+
+      <!-- Recommandations principales -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionReco">🏆 Modules SAP recommandés</h2>
+        <div class="recommendations-grid" id="recommendations-grid">
+          <!-- Généré dynamiquement -->
+        </div>
+      </section>
+
+      <!-- Graphique RIASEC -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionRiasec">🦭 Profil RIASEC</h2>
+        <div class="chart-container">
+          <canvas id="chart-riasec"></canvas>
+        </div>
+        <div id="riasec-interpretation" class="interpretation-text"></div>
+      </section>
+
+      <!-- Graphique Cognitif -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionCognitif">🧠 Préférences cognitives</h2>
+        <div class="chart-container">
+          <canvas id="chart-cognitif"></canvas>
+        </div>
+        <div id="cognitif-interpretation" class="interpretation-text"></div>
+      </section>
+
+      <!-- Score logique -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionLogique">🔢 Score logique</h2>
+        <div class="logic-score-container" id="logic-score-container">
+          <!-- Généré dynamiquement -->
+        </div>
+      </section>
+
+      <!-- Graphique Affinité SAP -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionSAP">⚙️ Affinités SAP</h2>
+        <div class="chart-container">
+          <canvas id="chart-sap"></canvas>
+        </div>
+      </section>
+
+      <!-- Profil DISC -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionDISC">🎤 Profil de personnalité DISC</h2>
+        <div id="disc-profile-container" class="disc-profile-container">
+          <!-- Généré dynamiquement -->
+        </div>
+        <div class="chart-container chart-container--disc">
+          <canvas id="chart-disc"></canvas>
+        </div>
+        <div id="disc-interpretation" class="interpretation-text"></div>
+      </section>
+
+      <!-- Description détaillée des modules recommandés -->
+      <section class="section">
+        <h2 class="section__title" data-i18n="sectionModules">📚 Description de vos modules</h2>
+        <div id="modules-detail">
+          <!-- Généré dynamiquement -->
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <div class="results-actions">
+        <button class="btn btn--secondary" id="btn-export" data-i18n="btnExport">📄 Exporter PDF</button>
+        <button class="btn btn--primary" id="btn-restart" data-i18n="btnRestart">🔄 Recommencer</button>
+      </div>
+      <p class="results-legal-link"><button class="btn-link" id="btn-legal-results" data-i18n="legalLink">Mentions légales &amp; Disclaimer</button></p>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       ÉCRAN MENTIONS LÉGALES
+  ════════════════════════════════════════════ -->
+  <div id="screen-legal" class="screen">
+    <div class="legal-container">
+      <div class="legal-header">
+        <button class="btn-link legal-back-btn" id="btn-legal-back" data-i18n="legalBack">← Retour</button>
+        <h1 class="legal-title" data-i18n="legalTitle">Mentions légales &amp; Disclaimer</h1>
+      </div>
+      <div class="legal-body" id="legal-body" data-i18n="legalBody"></div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       PIED DE PAGE
+  ════════════════════════════════════════════ -->
+  <footer class="app-footer" id="app-footer">
+    <a href="https://www.linkedin.com/in/rapha%C3%ABl-legros-833454111/" target="_blank" rel="noopener noreferrer" class="app-footer__link" aria-label="LinkedIn">
+      <svg class="app-footer__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      <span>LinkedIn</span>
+    </a>
+    <span class="app-footer__sep"></span>
+    <a href="https://github.com/OhAimGee" target="_blank" rel="noopener noreferrer" class="app-footer__link" aria-label="GitHub">
+      <svg class="app-footer__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      <span>GitHub</span>
+    </a>
+  </footer>
+
+  <!-- ════════════════════════════════════════════
+       SCRIPTS
+  ════════════════════════════════════════════ -->
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <!-- Données embarquées (évite fetch + blocage file://) -->
+  <script src="assets/data/questions.js"></script>
+  <!-- Traductions (i18n) -->
+  <script src="assets/data/i18n.js"></script>
+  <!-- Modules internes -->
+  <script src="scripts/tests/riasec.js"></script>
+  <script src="scripts/tests/cognitif.js"></script>
+  <script src="scripts/tests/logique.js"></script>
+  <script src="scripts/tests/disc.js"></script>
+  <script src="scripts/tests/affiniteSAP.js"></script>
+  <script src="scripts/interpretation.js"></script>
+  <script src="scripts/recommandationSAP.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/main.js"></script>
+
+</body>
+</html>

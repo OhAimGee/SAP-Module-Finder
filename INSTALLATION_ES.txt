@@ -1,0 +1,125 @@
+════════════════════════════════════════════════════════════════
+  SAP MODULE FINDER – Guía de instalación y uso
+  🇪🇸 ESPAÑOL
+════════════════════════════════════════════════════════════════
+
+Este sitio web funciona completamente en local, sin conexión a
+internet ni servidor. Solo tienes que descargar la carpeta y
+abrir un archivo en tu navegador.
+
+
+────────────────────────────────────────────
+  PASO 1 — Descargar la carpeta desde Google Drive
+────────────────────────────────────────────
+
+1. Abre el enlace de Google Drive que te han compartido.
+
+2. Una vez dentro de la carpeta compartida, haz clic en el
+   nombre de la carpeta en la barra de navegación arriba a
+   la izquierda para seleccionarla.
+
+3. Haz clic en el botón "⋮" (tres puntos) o haz clic derecho
+   sobre la carpeta y elige:
+       → "Descargar"
+
+4. Google Drive creará un archivo ZIP y la descarga comenzará
+   automáticamente (el archivo se llamará algo como
+   "Outils choix spé.zip").
+
+   ⚠ Si la carpeta es grande, la preparación del ZIP puede
+     tardar unos segundos.
+
+
+────────────────────────────────────────────
+  PASO 2 — Extraer el archivo ZIP
+────────────────────────────────────────────
+
+  En Windows:
+  ───────────
+  1. Localiza el archivo ZIP descargado (normalmente en la
+     carpeta "Descargas").
+  2. Haz clic derecho sobre él.
+  3. Elige "Extraer todo…" y luego haz clic en "Extraer".
+  4. Aparecerá una carpeta con el mismo nombre junto al ZIP.
+
+  En Mac:
+  ───────
+  1. Simplemente haz doble clic en el archivo ZIP.
+  2. La carpeta extraída aparece en el mismo lugar.
+
+  ✔ Puedes colocar la carpeta extraída donde quieras en
+    tu ordenador (Escritorio, Documentos, etc.).
+
+
+────────────────────────────────────────────
+  PASO 3 — Abrir el sitio web
+────────────────────────────────────────────
+
+1. Abre la carpeta extraída.
+
+2. Haz doble clic en el archivo:
+       index.html
+
+3. El sitio se abrirá en tu navegador predeterminado.
+
+   ✔ No se necesita ninguna instalación adicional.
+   ✔ No se necesita conexión a internet.
+   ✔ Todos los navegadores modernos son compatibles:
+       - Google Chrome  (recomendado)
+       - Mozilla Firefox
+       - Microsoft Edge
+       - Safari (Mac)
+
+
+────────────────────────────────────────────
+  CÓMO USAR EL SITIO
+────────────────────────────────────────────
+
+1. En la pantalla de inicio, selecciona el idioma deseado
+   (FR / EN / ES) y el tema (claro 🌙 / oscuro ☀️) usando
+   la barra en la esquina superior derecha.
+
+2. Haz clic en "Comenzar el test".
+
+3. Responde las 4 preguntas de contexto (área, experiencia
+   con SAP, preferencias de tareas, entorno de trabajo),
+   luego haz clic en "Iniciar los tests →".
+
+4. Completa los 5 tests en orden:
+       • RIASEC           – Intereses profesionales  (48 preguntas)
+       • Cognitivo        – Preferencias cognitivas  (28 preguntas)
+       • Lógica           – Razonamiento lógico      (15 preguntas)
+       • DISC             – Perfil de personalidad   (28 preguntas)
+       • Afinidades SAP   – Preferencias de negocio  (29 preguntas)
+
+5. Tus resultados mostrarán:
+       - Los 3 módulos SAP más adecuados para tu perfil
+       - Un índice de fiabilidad del análisis
+       - Gráficos detallados por dimensión
+       - Una interpretación personalizada
+
+6. Haz clic en "📄 Exportar PDF" para guardar o imprimir
+   tus resultados.
+
+7. Haz clic en "🔄 Reiniciar" para volver a hacer los tests.
+
+
+────────────────────────────────────────────
+  RESOLUCIÓN DE PROBLEMAS
+────────────────────────────────────────────
+
+❌ La página aparece en blanco o muestra errores:
+   → Asegúrate de haber extraído el ZIP antes de abrir el
+     archivo. Abrir index.html directamente desde dentro
+     del ZIP no funcionará.
+
+❌ Los gráficos no se muestran:
+   → Solo se necesita conexión a internet para cargar la
+     biblioteca de gráficos (Chart.js).
+     Conéctate y recarga la página (F5).
+
+❌ El archivo no se abre al hacer doble clic:
+   → Haz clic derecho en index.html
+     → "Abrir con" → elige tu navegador.
+
+════════════════════════════════════════════════════════════════
